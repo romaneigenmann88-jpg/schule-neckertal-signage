@@ -1,8 +1,8 @@
 {
   "groupId": "PRIMAR_STPETERZELL",
   "title": "Primarschule St. Peterzell",
-  "version": "2026-11-27T19:40:58Z",
-  "sourceHash": "7d1ab3feec8f23aea7ffa58e57703a8bc0f40bfdadd9d28b5971850934f0f614",
+  "version": "2026-11-30T14:36:12Z",
+  "sourceHash": "7d8ba870ff8496ffbf082fb1ad0cf7109ad57db9e2727eab6d72e139aa248964",
   "players": [],
   "editUrl": "https://docs.google.com/presentation/d/1x5QOSZ25ToPey4bUF3S9X-VVjIIoQ7BAmAGDqXguBsM/edit",
   "defaultSlideDurationSeconds": 12,
@@ -44,34 +44,39 @@
     "type": "renderedPowerPoint",
     "slides": [
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-001.png",
+        "file": "slides/2026-11-30T14-36-12Z/slide-001.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 1
       },
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-002.png",
+        "file": "slides/2026-11-30T14-36-12Z/slide-002.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 2
       },
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-003.png",
+        "file": "slides/2026-11-30T14-36-12Z/slide-003.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 3
       },
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-007.png",
-        "durationSeconds": 12,
-        "sourceSlideNumber": 7
+        "file": "slides/2026-11-30T14-36-12Z/slide-004.png",
+        "durationSeconds": 7,
+        "sourceSlideNumber": 4
       },
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-008.png",
-        "durationSeconds": 7,
+        "file": "slides/2026-11-30T14-36-12Z/slide-008.png",
+        "durationSeconds": 12,
         "sourceSlideNumber": 8
       },
       {
-        "file": "slides/2026-11-27T19-40-58Z/slide-011.png",
+        "file": "slides/2026-11-30T14-36-12Z/slide-009.png",
+        "durationSeconds": 7,
+        "sourceSlideNumber": 9
+      },
+      {
+        "file": "slides/2026-11-30T14-36-12Z/slide-012.png",
         "durationSeconds": 12,
-        "sourceSlideNumber": 11
+        "sourceSlideNumber": 12
       }
     ]
   },
