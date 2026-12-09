@@ -1,7 +1,7 @@
 {
   "groupId": "PRIMAR_STPETERZELL",
   "title": "Primarschule St. Peterzell",
-  "version": "2026-12-04T19:12:04Z",
+  "version": "2026-12-09T14:51:17Z",
   "sourceHash": "f57efa0508fabd75ecd5f3c7e57d719635d9dbcc6b20e8546f584d84f2df980c",
   "players": [],
   "editUrl": "https://docs.google.com/presentation/d/1x5QOSZ25ToPey4bUF3S9X-VVjIIoQ7BAmAGDqXguBsM/edit",
@@ -44,67 +44,67 @@
     "type": "renderedPowerPoint",
     "slides": [
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-001.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-001.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 1
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-002.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-002.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 2
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-003.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-003.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 3
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-004.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-004.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 4
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-005.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-005.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 5
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-006.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-006.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 6
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-007.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-007.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 7
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-008.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-008.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 8
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-009.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-009.png",
         "durationSeconds": 1,
         "sourceSlideNumber": 9
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-010.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-010.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 10
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-012.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-012.png",
         "durationSeconds": 12,
         "sourceSlideNumber": 12
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-015.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-015.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 15
       },
       {
-        "file": "slides/2026-12-04T19-12-04Z/slide-018.png",
+        "file": "slides/2026-12-09T14-51-17Z/slide-018.png",
         "durationSeconds": 12,
         "sourceSlideNumber": 18
       }
