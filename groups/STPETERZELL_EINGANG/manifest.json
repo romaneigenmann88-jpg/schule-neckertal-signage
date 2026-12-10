@@ -1,10 +1,10 @@
 {
   "groupId": "STPETERZELL_EINGANG",
   "title": "St. Peterzell - Eingang",
-  "version": "2026-12-09T14:51:17Z",
-  "sourceHash": "1556d9fcc8ee7a3948d442eae6972ec96dcaf10db732fd7a76149ecb761fba4d",
+  "version": "2026-12-10T15:23:52Z",
+  "sourceHash": "269e6c73402bdabef3229b52c84303fa9fb3e92bf3ec9a148e5dcd59eadfab26",
   "players": [],
-  "editUrl": "https://docs.google.com/presentation/d/1kuY1Fun8uBMWQs4IZnuNqXlE1EhJGnCE4D4A78VuMis/edit",
+  "editUrl": "https://docs.google.com/presentation/d/1ZeZfinNBLXKcpgGIW32ByHQub-vz0rl_VSdLQrwMYHE/edit",
   "defaultSlideDurationSeconds": 12,
   "schedule": {
     "monday": {
@@ -44,29 +44,34 @@
     "type": "renderedPowerPoint",
     "slides": [
       {
-        "file": "slides/2026-12-09T14-51-17Z/slide-001.png",
+        "file": "slides/2026-12-10T15-23-52Z/slide-001.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 1
       },
       {
-        "file": "slides/2026-12-09T14-51-17Z/slide-002.png",
+        "file": "slides/2026-12-10T15-23-52Z/slide-002.png",
         "durationSeconds": 7,
         "sourceSlideNumber": 2
       },
       {
-        "file": "slides/2026-12-09T14-51-17Z/slide-004.png",
+        "file": "slides/2026-12-10T15-23-52Z/slide-004.png",
         "durationSeconds": 20,
         "sourceSlideNumber": 4
       },
       {
-        "file": "slides/2026-12-09T14-51-17Z/slide-006.png",
+        "file": "slides/2026-12-10T15-23-52Z/slide-005.png",
         "durationSeconds": 20,
-        "sourceSlideNumber": 6
+        "sourceSlideNumber": 5
       },
       {
-        "file": "slides/2026-12-09T14-51-17Z/slide-007.png",
+        "file": "slides/2026-12-10T15-23-52Z/slide-007.png",
         "durationSeconds": 20,
         "sourceSlideNumber": 7
+      },
+      {
+        "file": "slides/2026-12-10T15-23-52Z/slide-008.png",
+        "durationSeconds": 20,
+        "sourceSlideNumber": 8
       }
     ]
   },
